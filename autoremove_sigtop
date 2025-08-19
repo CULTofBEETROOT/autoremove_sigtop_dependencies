@@ -1,0 +1,38 @@
+#!bin/bash
+
+apt autoremove gir1.2-glib-2.0-dev  
+apt autoremove golang-1.24-go   
+apt autoremove golang-src       
+apt autoremove libgio-2.0-dev         
+apt autoremove libglib2.0-dev-bin  
+apt autoremove libpcre2-dev     
+apt autoremove libsepol-dev              
+apt autoremove pkgconf-bin
+apt autoremove girepository-tools   
+apt autoremove golang-1.24-src  
+apt autoremove libblkid-dev     
+apt autoremove libgio-2.0-dev-bin     
+apt autoremove libgpg-error-dev    
+apt autoremove libpcre2-posix3  
+apt autoremove libsysprof-capture-4-dev  
+apt autoremove uuid-dev
+apt autoremove golang-1.24          
+apt autoremove golang-doc       
+apt autoremove libffi-dev       
+apt autoremove libgirepository-2.0-0  
+apt autoremove libmount-dev        
+apt autoremove libpkgconf3      
+apt autoremove native-architecture
+apt autoremove golang-1.24-doc      
+apt autoremove golang-go        
+apt autoremove libgcrypt20-dev  
+apt autoremove libglib2.0-dev         
+apt autoremove libpcre2-32-0       
+apt autoremove libselinux1-dev  
+apt autoremove pkgconf
+apt autoremove golang
+
+apt update 
+apt upgrade -y 
+apt rm -R ~/go
+
